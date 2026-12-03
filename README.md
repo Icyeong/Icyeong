@@ -1,69 +1,25 @@
-<!--    
-**Icyeong/Icyeong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.    
-     
-Here are some ideas to get you started:
+# 임채영 · Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...   
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...  
-- ⚡ Fun fact: ...  
--->. 
+도미노피자 주문 웹 서비스에서 프로토타입 제안부터 MVP, 정식 신규 플랫폼 구축까지 참여하며 회원·인증, 주문, 결제, 실시간 주문 상태 등 핵심 사용자 흐름을 구현했습니다.
 
-# Chaeyeong Imm (임채영)    
-   
+React · Next.js · TypeScript를 주로 쓰고, 사용자 흐름이 끊기지 않는 화면을 만드는 데 관심이 많습니다.
 
-<!--
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIcyeong&count_bg=%2342BA3E&title_bg=%23555555&icon=iconify.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)](https://hits.seeyoufarm.com)
-<img src="https://github.com/dav1dk1m/dav1dk1m/blob/main/Image.png" width="30%" align="right">.  
-![](https://komarev.com/ghpvc/?username=dav1dIcyeongk1m&color=brightgreen&label=PROFILE+VIEWS)
-- 👨‍🎓 I’m currently a Software System Engineering Student 🖥️
-- 🌱 I’m currently learning React and TypeScript :woman_technologist:
--->
+### Projects
 
+| 프로젝트 | 내용 | 기술 |
+| --- | --- | --- |
+| [HLS 강의 플레이어](https://github.com/Icyeong/HLS-lecture-player) | 네이티브 HLS·hls.js 분기, 재생 상태 6단계와 오류·재시도 처리, 강의별 이어보기 | React · TypeScript · hls.js |
+| [SNS 피드 서비스](https://github.com/Icyeong/instagram-clone) | 무한 스크롤과 react-virtual 기반 피드 가상화, Firebase 인증, Vercel 배포 | Next.js · TanStack Query · Zustand |
+| [MOMO](https://github.com/project-momo/momo-fe) | 모임·멘토링 예약 서비스 팀 프로젝트, TossPayments 결제 연동 | Next.js · Recoil |
+| [스택오버플로우 클론](https://github.com/Icyeong/seb40_pre_033) | 프론트엔드 4명·백엔드 3명 팀 프로젝트 | JavaScript |
 
-# Hi there 👋
-<br>
-I'm a Front-End Developer, Chaeyeong Imm.
+### Tech
 
+- **주력** React, Next.js, TypeScript, Redux Toolkit, TanStack Query
+- **경험** Vue 3, Nuxt, Zustand, Recoil, Tailwind CSS, Styled-components, WebSocket(STOMP)
+- **협업** GitLab, Jira, Confluence, Figma, Storybook
 
-<br />
-<br />
-<br />
+### Contact
 
-### Languages:
-<p float="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/reactquery-FF4154?style=for-the-badge&logo=reactquery&logoColor=white">
-  <img src="https://img.shields.io/badge/Zustand-263238?style=for-the-badge&logo=zustand&logoColor=white">
-  <img src="https://img.shields.io/badge/Recoil-0075EB?style=for-the-badge&logo=revolut&logoColor=white">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white">
-  <img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/JQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-</p>
-
-### Tools:
-<p float="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Gitlab-181717?style=for-the-badge&logo=gitlab&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual Studio-5C2D91?style=for-the-badge&logo=VisualStudio&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-
-</p>
-
-
-
-<br />
-<br />
-<img align="left" alt="dav1dk1m's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Icyeong&show_icons=true&hide_border=false&theme=radical" />
-<img align="right" alt="dav1dk1m's GitHub Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Icyeong&theme=radical" />
-
+- Email: dbcjswjs@gmail.com
+- Portfolio: https://portfolio-gaoi-git-main-icyeongs-projects.vercel.app/
