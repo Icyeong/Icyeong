@@ -1,61 +1,11 @@
-<!--    
-**Icyeong/Icyeong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.    
-     
-Here are some ideas to get you started:
+# 임채영 · Frontend Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...   
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...  
-- ⚡ Fun fact: ...  
--->. 
+회원·인증, 주문, 결제, 실시간 상태처럼 서비스의 핵심 사용자 흐름을 다루는 웹 서비스를 개발해 왔습니다.
 
-# Chaeyeong Imm (임채영)    
-   
+React · Next.js · TypeScript를 주로 쓰고, 사용자 흐름이 끊기지 않는 화면을 만드는 데 관심이 많습니다.
 
-<!--
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FIcyeong&count_bg=%2342BA3E&title_bg=%23555555&icon=iconify.svg&icon_color=%23E7E7E7&title=HITS&edge_flat=false)](https://hits.seeyoufarm.com)
-<img src="https://github.com/dav1dk1m/dav1dk1m/blob/main/Image.png" width="30%" align="right">.  
-![](https://komarev.com/ghpvc/?username=dav1dIcyeongk1m&color=brightgreen&label=PROFILE+VIEWS)
-- 👨‍🎓 I’m currently a Software System Engineering Student 🖥️
-- 🌱 I’m currently learning React and TypeScript :woman_technologist:
--->
+### Tech
 
-
-# Hi there 👋
-<br>
-I'm a Front-End Developer, Chaeyeong Imm.
-
-
-<br />
-<br />
-<br />
-
-### Languages:
-<p float="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/reactquery-FF4154?style=for-the-badge&logo=reactquery&logoColor=white">
-  <img src="https://img.shields.io/badge/Zustand-263238?style=for-the-badge&logo=zustand&logoColor=white">
-  <img src="https://img.shields.io/badge/Recoil-0075EB?style=for-the-badge&logo=revolut&logoColor=white">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white">
-  <img src="https://img.shields.io/badge/typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/JQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-  <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-</p>
-
-### Tools:
-<p float="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Gitlab-181717?style=for-the-badge&logo=gitlab&logoColor=white">
-  <img src="https://img.shields.io/badge/Visual Studio-5C2D91?style=for-the-badge&logo=VisualStudio&logoColor=white">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">
-
-</p>
+- **주력** React, Next.js, TypeScript, Redux Toolkit, TanStack Query
+- **경험** Vue 3, Nuxt, Zustand, Recoil, Tailwind CSS, Styled-components, WebSocket(STOMP)
+- **협업** GitLab, Jira, Confluence, Figma, Storybook
